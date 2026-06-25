@@ -1,0 +1,361 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:2:1-95:12
+INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:2:1-95:12
+INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:2:1-95:12
+INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:2:1-95:12
+MERGED from [com.google.android.material:material:1.9.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d6bfe97bd5db3d0e581059bc6baf02d4/transformed/material-1.9.0/AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookair/.gradle/caches/9.1.0/transforms/c6199a075abf17d331f6d221313443b6/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/23bf5431a06477b81d7fd429e5446274/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/af74ba45bf7299bace9e1e6787371bc5/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/786a7921b10bbf06db8e0480c3e5e093/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/macbookair/.gradle/caches/9.1.0/transforms/176777e1edc9172a4ad912d701ee11b4/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.6.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/f14d4b3ff27fbd5df3e9e4714205edc0/transformed/jetified-activity-1.6.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/7d4b3e88122d1ad3d173bca29eb5ff93/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/31063fb8771a8de63a650d67e4e32152/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/de125811f6f328ac26bfc93c818ba003/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/8eff0f7099889b864b2f33ad4ad11c2c/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/8ad67ae2a2faf3653ad5da42a81bccdf/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/93803e6e93f10656a1f2f2fe0c8d1e9d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/c8007bcd05d89f13e48e75a9fe0908c3/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/7ddf02651d6b432ee38dde0cb07718bc/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/30401fa95cee1ced22d1de50429da36d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/cc4ee23043c24d8c37ee8eb4ca53a20a/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/08df321e1d414a033922550887cb8df4/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/4bc6c0749365b19eb1fe21b4184fc16d/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/07d31e80f20563a786ab94dea839336f/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/496782fa1ff48f69c00ad3f39126f3e0/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/5da76faf75deb5ea773cb6effd449ce7/transformed/jetified-core-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/6e7a9a92019545474f90b7e7b370fb5d/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/784650c3dada49561c461dbde8f882e4/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/3760d13e1c5049b7594f2b1d06f3014a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/392efa1cf52a01faa42c698cca911fbc/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/fbe5f3c1efdba4ee4173c137df62afed/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d1b995e27f96019e9ce48b584eb87904/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/0d56dac91fb7cd0a7ffaa5f09d2f1c02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/3ac9f00a6ed5aaf3ca454577d6ed3a77/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/bb93c553cb10815bf9ac22e6eae8fced/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1e085e3b839211434dc710aac00d6a9c/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/e9c90df810ef41542d56159dbccec558/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/457378c0a1097fac144dd533fce87935/transformed/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/e7a27851919cfa9e9233c8662e254906/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1a41481b512419c2805967bd605ad306/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/fa087d993aa6e98536a8b9888088988a/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECEIVE_SMS
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:5:5-70
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:5:22-67
+uses-permission#android.permission.SEND_SMS
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:6:22-64
+uses-permission#android.permission.INTERNET
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:7:22-64
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:8:22-73
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:9:22-76
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:13:5-75
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:13:22-72
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:14:5-77
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:14:22-74
+application
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:16:5-93:19
+INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:16:5-93:19
+MERGED from [com.google.android.material:material:1.9.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d6bfe97bd5db3d0e581059bc6baf02d4/transformed/material-1.9.0/AndroidManifest.xml:24:5-20
+MERGED from [com.google.android.material:material:1.9.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d6bfe97bd5db3d0e581059bc6baf02d4/transformed/material-1.9.0/AndroidManifest.xml:24:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookair/.gradle/caches/9.1.0/transforms/c6199a075abf17d331f6d221313443b6/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookair/.gradle/caches/9.1.0/transforms/c6199a075abf17d331f6d221313443b6/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/0d56dac91fb7cd0a7ffaa5f09d2f1c02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/0d56dac91fb7cd0a7ffaa5f09d2f1c02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/3ac9f00a6ed5aaf3ca454577d6ed3a77/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/3ac9f00a6ed5aaf3ca454577d6ed3a77/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:23:9-35
+	android:label
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:21:9-41
+	android:fullBackupContent
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:19:9-54
+	android:roundIcon
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:22:9-55
+	tools:targetApi
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:26:9-29
+	android:icon
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:20:9-50
+	android:allowBackup
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:17:9-35
+	android:theme
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:24:9-44
+	android:dataExtractionRules
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:18:9-65
+	android:usesCleartextTraffic
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:25:9-44
+activity#com.example.smsnat.MainActivity
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:28:9-35:20
+	android:exported
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:30:13-36
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:29:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:31:13-34:29
+action#android.intent.action.MAIN
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:32:17-69
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:32:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:33:17-77
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:33:27-74
+receiver#com.example.smsnat.SmsReceiver
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:37:9-45:20
+	android:enabled
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:39:13-35
+	android:exported
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:40:13-36
+	android:permission
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:41:13-66
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:38:13-40
+intent-filter#action:name:android.provider.Telephony.SMS_RECEIVED
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:42:13-44:29
+	android:priority
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:42:28-50
+action#android.provider.Telephony.SMS_RECEIVED
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:43:17-82
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:43:25-79
+receiver#com.example.smsnat.MmsReceiver
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:48:9-56:20
+	android:exported
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:51:13-71
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:49:13-40
+intent-filter#action:name:android.provider.Telephony.WAP_PUSH_DELIVER+data:mimeType:application/vnd.wap.mms-message
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:52:13-55:29
+action#android.provider.Telephony.WAP_PUSH_DELIVER
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:53:17-86
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:53:25-83
+data
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+	android:scheme
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+	android:mimeType
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:23-73
+service#com.example.smsnat.HeadlessSmsSendService
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:58:9-70:19
+	android:exported
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:60:13-36
+	android:permission
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:61:13-77
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:59:13-51
+intent-filter#action:name:android.intent.action.RESPOND_VIA_MESSAGE+category:name:android.intent.category.DEFAULT+data:scheme:mms+data:scheme:mmsto+data:scheme:sms+data:scheme:smsto
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:62:13-69:29
+action#android.intent.action.RESPOND_VIA_MESSAGE
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:63:17-84
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:63:25-81
+category#android.intent.category.DEFAULT
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:64:17-76
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:64:27-73
+activity#com.example.smsnat.ComposeSmsActivity
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:72:9-85:20
+	android:exported
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:74:13-36
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:73:13-47
+intent-filter#action:name:android.intent.action.SEND+action:name:android.intent.action.SENDTO+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:mms+data:scheme:mmsto+data:scheme:sms+data:scheme:smsto
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:75:13-84:29
+action#android.intent.action.SEND
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:76:17-69
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:76:25-66
+action#android.intent.action.SENDTO
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:77:17-71
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:77:25-68
+category#android.intent.category.BROWSABLE
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:79:17-78
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:79:27-75
+service#com.example.smsnat.HeartbeatService
+ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:87:9-91:57
+	android:enabled
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:89:14-36
+	android:exported
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:90:14-38
+	android:foregroundServiceType
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:91:14-54
+	android:name
+		ADDED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:88:14-46
+uses-sdk
+INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.9.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d6bfe97bd5db3d0e581059bc6baf02d4/transformed/material-1.9.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.material:material:1.9.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d6bfe97bd5db3d0e581059bc6baf02d4/transformed/material-1.9.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookair/.gradle/caches/9.1.0/transforms/c6199a075abf17d331f6d221313443b6/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookair/.gradle/caches/9.1.0/transforms/c6199a075abf17d331f6d221313443b6/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/23bf5431a06477b81d7fd429e5446274/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/23bf5431a06477b81d7fd429e5446274/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/af74ba45bf7299bace9e1e6787371bc5/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/af74ba45bf7299bace9e1e6787371bc5/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/786a7921b10bbf06db8e0480c3e5e093/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/786a7921b10bbf06db8e0480c3e5e093/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/macbookair/.gradle/caches/9.1.0/transforms/176777e1edc9172a4ad912d701ee11b4/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/macbookair/.gradle/caches/9.1.0/transforms/176777e1edc9172a4ad912d701ee11b4/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.6.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/f14d4b3ff27fbd5df3e9e4714205edc0/transformed/jetified-activity-1.6.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.6.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/f14d4b3ff27fbd5df3e9e4714205edc0/transformed/jetified-activity-1.6.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/7d4b3e88122d1ad3d173bca29eb5ff93/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/7d4b3e88122d1ad3d173bca29eb5ff93/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/31063fb8771a8de63a650d67e4e32152/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/31063fb8771a8de63a650d67e4e32152/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/de125811f6f328ac26bfc93c818ba003/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/de125811f6f328ac26bfc93c818ba003/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/8eff0f7099889b864b2f33ad4ad11c2c/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/8eff0f7099889b864b2f33ad4ad11c2c/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/8ad67ae2a2faf3653ad5da42a81bccdf/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/8ad67ae2a2faf3653ad5da42a81bccdf/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/93803e6e93f10656a1f2f2fe0c8d1e9d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/93803e6e93f10656a1f2f2fe0c8d1e9d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/c8007bcd05d89f13e48e75a9fe0908c3/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/c8007bcd05d89f13e48e75a9fe0908c3/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/7ddf02651d6b432ee38dde0cb07718bc/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/7ddf02651d6b432ee38dde0cb07718bc/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/30401fa95cee1ced22d1de50429da36d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/30401fa95cee1ced22d1de50429da36d/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/cc4ee23043c24d8c37ee8eb4ca53a20a/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/cc4ee23043c24d8c37ee8eb4ca53a20a/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/08df321e1d414a033922550887cb8df4/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/08df321e1d414a033922550887cb8df4/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/4bc6c0749365b19eb1fe21b4184fc16d/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/4bc6c0749365b19eb1fe21b4184fc16d/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/07d31e80f20563a786ab94dea839336f/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/07d31e80f20563a786ab94dea839336f/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/496782fa1ff48f69c00ad3f39126f3e0/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/496782fa1ff48f69c00ad3f39126f3e0/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/5da76faf75deb5ea773cb6effd449ce7/transformed/jetified-core-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/5da76faf75deb5ea773cb6effd449ce7/transformed/jetified-core-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/6e7a9a92019545474f90b7e7b370fb5d/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/6e7a9a92019545474f90b7e7b370fb5d/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/784650c3dada49561c461dbde8f882e4/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/784650c3dada49561c461dbde8f882e4/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/3760d13e1c5049b7594f2b1d06f3014a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/3760d13e1c5049b7594f2b1d06f3014a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/392efa1cf52a01faa42c698cca911fbc/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/392efa1cf52a01faa42c698cca911fbc/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/fbe5f3c1efdba4ee4173c137df62afed/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/fbe5f3c1efdba4ee4173c137df62afed/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d1b995e27f96019e9ce48b584eb87904/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/d1b995e27f96019e9ce48b584eb87904/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/0d56dac91fb7cd0a7ffaa5f09d2f1c02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/0d56dac91fb7cd0a7ffaa5f09d2f1c02/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/3ac9f00a6ed5aaf3ca454577d6ed3a77/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/3ac9f00a6ed5aaf3ca454577d6ed3a77/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/bb93c553cb10815bf9ac22e6eae8fced/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/bb93c553cb10815bf9ac22e6eae8fced/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1e085e3b839211434dc710aac00d6a9c/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1e085e3b839211434dc710aac00d6a9c/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/e9c90df810ef41542d56159dbccec558/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/e9c90df810ef41542d56159dbccec558/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/457378c0a1097fac144dd533fce87935/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/457378c0a1097fac144dd533fce87935/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/e7a27851919cfa9e9233c8662e254906/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/e7a27851919cfa9e9233c8662e254906/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1a41481b512419c2805967bd605ad306/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1a41481b512419c2805967bd605ad306/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/fa087d993aa6e98536a8b9888088988a/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/fa087d993aa6e98536a8b9888088988a/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/3ac9f00a6ed5aaf3ca454577d6ed3a77/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/3ac9f00a6ed5aaf3ca454577d6ed3a77/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+permission#com.example.smsnat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.smsnat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78

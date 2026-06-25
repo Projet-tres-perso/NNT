@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS-NAT</string>
+    <string name="status_running">RUNNING [PORT:8081]</string>
+    <string name="status_connecting">CONNECTING...</string>
+    <string name="status_connected">CONNECTED [%s]</string>
+    <string name="status_connection_failed">CONNECTION FAILED: %d</string>
+    <string name="status_connection_error">CONNECTION ERROR</string>
+    <string name="toast_connected">Connected to Gateway!</string>
+    <string name="toast_error">Error: %s</string>
+    <string name="toast_config_saved">Config Saved</string>
+    <string name="toast_sim_selected">SIM: %s</string>
+    <string name="permissions_title">Permissions Required</string>
+    <string name="permissions_message">This app functions as an SMS Gateway. It sends and receives SMS messages on behalf of your local network clients.\n\nWithout SMS and Phone State permissions, the app cannot function.\n\nPlease grant these permissions in the next screen.</string>
+    <string name="button_ok">OK</string>
+    <string name="button_exit">Exit App</string>
+</resources>

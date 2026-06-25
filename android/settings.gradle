@@ -1,0 +1,2 @@
+rootProject.name = "SMS-NAT"
+include ':app'

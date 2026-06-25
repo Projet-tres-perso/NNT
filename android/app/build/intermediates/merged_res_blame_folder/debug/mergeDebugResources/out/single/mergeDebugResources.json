@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.smsnat.app-debug-28:/drawable_rounded_badge.xml.flat",
+        "source": "com.example.smsnat.app-main-30:/drawable/rounded_badge.xml"
+    },
+    {
+        "merged": "com.example.smsnat.app-debug-28:/layout_activity_main.xml.flat",
+        "source": "com.example.smsnat.app-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.smsnat.app-debug-28:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.smsnat.app-main-30:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.smsnat.app-debug-28:/xml_backup_rules.xml.flat",
+        "source": "com.example.smsnat.app-main-30:/xml/backup_rules.xml"
+    }
+]

@@ -1,0 +1,240 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.smsnat"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+11-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:5:5-70
+11-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:5:22-67
+12    <uses-permission android:name="android.permission.SEND_SMS" />
+12-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:6:5-67
+12-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:7:5-67
+13-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:7:22-64
+14    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+14-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:8:5-76
+14-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:8:22-73
+15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+15-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:9:5-79
+15-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:9:22-76
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:7:5-67
+16-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:7:22-64
+17    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+17-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:8:5-76
+17-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:8:22-73
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:9:5-79
+18-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:9:22-76
+19    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+19-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:13:5-75
+19-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:13:22-72
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+20-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:14:5-77
+20-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:14:22-74
+21
+22    <permission
+22-->[androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+23        android:name="com.example.smsnat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.example.smsnat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:16:5-93:19
+29        android:allowBackup="true"
+29-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:17:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.10.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/15f625a62e98e8439170ce2ef34df236/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
+31        android:dataExtractionRules="@xml/data_extraction_rules"
+31-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:18:9-65
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:fullBackupContent="@xml/backup_rules"
+34-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:19:9-54
+35        android:icon="@android:drawable/btn_star"
+35-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:20:9-50
+36        android:label="@string/app_name"
+36-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:21:9-41
+37        android:roundIcon="@android:drawable/btn_star"
+37-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:22:9-55
+38        android:supportsRtl="true"
+38-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:23:9-35
+39        android:testOnly="true"
+40        android:theme="@style/Theme.SMSNAT"
+40-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:24:9-44
+41        android:usesCleartextTraffic="true" >
+41-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:25:9-44
+42        <activity
+42-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:28:9-35:20
+43            android:name="com.example.smsnat.MainActivity"
+43-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:29:13-41
+44            android:exported="true" >
+44-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:30:13-36
+45            <intent-filter>
+45-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:31:13-34:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:32:17-69
+46-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:32:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:33:17-77
+48-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:33:27-74
+49            </intent-filter>
+50        </activity>
+51
+52        <receiver
+52-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:37:9-45:20
+53            android:name="com.example.smsnat.SmsReceiver"
+53-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:38:13-40
+54            android:enabled="true"
+54-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:39:13-35
+55            android:exported="true"
+55-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:40:13-36
+56            android:permission="android.permission.BROADCAST_SMS" >
+56-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:41:13-66
+57            <intent-filter android:priority="999" >
+57-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:42:13-44:29
+57-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:42:28-50
+58                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+58-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:43:17-82
+58-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:43:25-79
+59            </intent-filter>
+60        </receiver>
+61
+62        <!-- Default SMS App Requirements -->
+63        <receiver
+63-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:48:9-56:20
+64            android:name="com.example.smsnat.MmsReceiver"
+64-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:49:13-40
+65            android:exported="true"
+65-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:50:13-36
+66            android:permission="android.permission.BROADCAST_WAP_PUSH" >
+66-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:51:13-71
+67            <intent-filter>
+67-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:52:13-55:29
+68                <action android:name="android.provider.Telephony.WAP_PUSH_DELIVER" />
+68-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:53:17-86
+68-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:53:25-83
+69
+70                <data android:mimeType="application/vnd.wap.mms-message" />
+70-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+70-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:23-73
+71            </intent-filter>
+72        </receiver>
+73
+74        <service
+74-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:58:9-70:19
+75            android:name="com.example.smsnat.HeadlessSmsSendService"
+75-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:59:13-51
+76            android:exported="true"
+76-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:60:13-36
+77            android:permission="android.permission.SEND_RESPOND_VIA_MESSAGE" >
+77-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:61:13-77
+78            <intent-filter>
+78-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:62:13-69:29
+79                <action android:name="android.intent.action.RESPOND_VIA_MESSAGE" />
+79-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:63:17-84
+79-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:63:25-81
+80
+81                <category android:name="android.intent.category.DEFAULT" />
+81-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:64:17-76
+81-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:64:27-73
+82
+83                <data android:scheme="sms" />
+83-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+83-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+84                <data android:scheme="smsto" />
+84-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+84-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+85                <data android:scheme="mms" />
+85-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+85-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+86                <data android:scheme="mmsto" />
+86-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+86-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+87            </intent-filter>
+88        </service>
+89
+90        <activity
+90-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:72:9-85:20
+91            android:name="com.example.smsnat.ComposeSmsActivity"
+91-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:73:13-47
+92            android:exported="true" >
+92-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:74:13-36
+93            <intent-filter>
+93-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:75:13-84:29
+94                <action android:name="android.intent.action.SEND" />
+94-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:76:17-69
+94-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:76:25-66
+95                <action android:name="android.intent.action.SENDTO" />
+95-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:77:17-71
+95-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:77:25-68
+96
+97                <category android:name="android.intent.category.DEFAULT" />
+97-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:64:17-76
+97-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:64:27-73
+98                <category android:name="android.intent.category.BROWSABLE" />
+98-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:79:17-78
+98-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:79:27-75
+99
+100                <data android:scheme="sms" />
+100-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+100-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+101                <data android:scheme="smsto" />
+101-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+101-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+102                <data android:scheme="mms" />
+102-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+102-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+103                <data android:scheme="mmsto" />
+103-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:54:17-76
+103-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:65:23-43
+104            </intent-filter>
+105        </activity>
+106
+107        <service
+107-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:87:9-91:57
+108            android:name="com.example.smsnat.HeartbeatService"
+108-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:88:14-46
+109            android:enabled="true"
+109-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:89:14-36
+110            android:exported="false"
+110-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:90:14-38
+111            android:foregroundServiceType="dataSync" />
+111-->/Users/macbookair/Documents/Proj/NNT/sms-nat-project/android/app/src/main/AndroidManifest.xml:91:14-54
+112
+113        <provider
+113-->[androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+114            android:name="androidx.startup.InitializationProvider"
+114-->[androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+115            android:authorities="com.example.smsnat.androidx-startup"
+115-->[androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+116            android:exported="false" >
+116-->[androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+117            <meta-data
+117-->[androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+118                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+118-->[androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+119                android:value="androidx.startup" />
+119-->[androidx.emoji2:emoji2:1.2.0] /Users/macbookair/.gradle/caches/9.1.0/transforms/1f40ffa3ecc05e52dd232cf26b3c3746/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+120            <meta-data
+120-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+121                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+121-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+122                android:value="androidx.startup" />
+122-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/macbookair/.gradle/caches/9.1.0/transforms/1685a8737b64d45f19ea818900f2a3ef/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+123        </provider>
+124    </application>
+125
+126</manifest>

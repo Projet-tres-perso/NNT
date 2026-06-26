@@ -3,7 +3,6 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104-teal?logo=fastapi)](https://fastapi.tiangolo.com)
 [![Android](https://img.shields.io/badge/Android-Kotlin-green?logo=android)](https://developer.android.com)
-[![Licence](https://img.shields.io/badge/Licence-Projet%20Académique-lightgrey)](./LICENSE)
 
 > **Système de communication d'urgence par SMS avec traversée NAT (Network Address Translation).**
 >
@@ -402,12 +401,12 @@ pytest tests/ --cov=gateway --cov-report=html
 
 ## 📄 Licence
 
-Projet de recherche académique — Usage éducationnel et recherche uniquement.
+Projet de recherche personnelle — Usage éducationnel, recherche, pour les ONGs et à but non lucratif uniquement.
 
 © Université — 2024
 
 ---
 
 <p align="center">
-  <sub>Développé dans le cadre d'un projet de recherche académique sur les systèmes de communication résilients.</sub>
+  <sub>Développé dans le cadre d'un projet personnel sur les systèmes de communication résilients.</sub>
 </p>

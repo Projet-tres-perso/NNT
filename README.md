@@ -403,8 +403,6 @@ pytest tests/ --cov=gateway --cov-report=html
 
 Projet de recherche personnelle — Usage éducationnel, recherche, pour les ONGs et à but non lucratif uniquement.
 
-© Université — 2024
-
 ---
 
 <p align="center">
